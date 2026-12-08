@@ -10,25 +10,7 @@
   <rights>All rights reserved 2026, TT</rights>
   <subtitle>一个蒟蒻的博客</subtitle>
   <title>TT's Blog</title>
-  <updated>2026-12-08T08:41:41.802Z</updated>
-  <entry>
-    <author>
-      <name>TT</name>
-    </author>
-    <category term="日记" scheme="http://example.com/categories/%E6%97%A5%E8%AE%B0/"/>
-    <category term="竞赛" scheme="http://example.com/tags/%E7%AB%9E%E8%B5%9B/"/>
-    <category term="日记" scheme="http://example.com/tags/%E6%97%A5%E8%AE%B0/"/>
-    <category term="加密内容" scheme="http://example.com/tags/%E5%8A%A0%E5%AF%86%E5%86%85%E5%AE%B9/"/>
-    <content>
-      <![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"     data-hbe-format="5"     data-wpm="抱歉, 这个密码看着不太对, 请再试试."     data-whm="抱歉, 这个密码看着不太对, 请再试试."     data-salt="03c3fdaeff3227196880488faec0574f246da4c84e39d049ec96cabfc94df17d"     data-nonce="14c9142b719abf232a46fea6"     data-kdf-iterations="32768"     data-auto-save="false">  <script id="hbeData" type="hbeData">    48424535050301010f00080003000000a8e9d61b69ac1f33be999a31045ff8ec2c778a8153c8b09e81a6388f4cdb60ac8729ffbd5861605f076b352f037b6e3c6a788e99fe25f5510ad45b10df1aa62e0b3e7ad20daf9e4036cf90ff0d4b1ea704f36536795857f3186d0c561de8b8725d7a5d3bcf44a2c14712059b5f8a8b80cd9c424a0775d4a99448dcc90c573ba29e91813a80f715adc5cc3256283004e5b13f6c92539c3ba6bbe290b1d47b0b650c3fdfe15b40df363faceba63a55fd883b055f74e0bc176848df517b23e7cb2d52d02d5ee9d7744d6e1765eeb75c183ca156f71cc99186f712b26e4f8ba0c3379c061bc7d63d6330dfbd0ac38c812e4d2b8c0e76110da7c52828df92f48c38918b39d04fa4e7402081b0faeb07fddc640a88ddba3cbc44602282ac061c3b915485fbc9ab0b34933ccf41d5ba71cc8758744dff87f574f6b1424f69b68f3c92618eb0d16df57a3c9a1a7fd4cf16bb2d1bc6b26dbe58e6b75964301a8f7f2465b5  </script>  <div class="hbe hbe-content">    <form id="hbeForm" class="hbe hbe-form">      <div class="hbe hbe-input hbe-input-flip hbe-classic">        <input class="hbe hbe-input-field hbe-input-field-flip" type="password" id="hbePass">        <label class="hbe hbe-input-label hbe-input-label-flip" for="hbePass">          <span class="hbe hbe-input-label-content hbe-input-label-content-flip">您好, 这里需要密码.</span>          <span class="hbe-roll" aria-hidden="true">您好, 这里需要密码.</span>        </label>      </div>      <button class="hbe hbe-button" type="submit"><span class="hbe hbe-button-text">解密</span></button>      <div class="hbe hbe-error" role="alert"></div>    </form>  </div></div><script data-pjax src="/lib/hbe.f46a67b14d.js" integrity="sha384-0c1SlkNPXLuJipeTUj2X21b9zFEp1+1kf0wZ5ROUWmiRsDe6obFF8iYZbDxtDoqA" crossorigin="anonymous"></script><link href="/css/hbe.286b6ab0fd.css" rel="stylesheet" type="text/css" integrity="sha384-g56OQXsmR9psqAEaBdVv9V/BDO5ZAd+56RQJmw1Nfj5W4pPHWxHChzI7TRTzdwdq" crossorigin="anonymous">]]>
-    </content>
-    <id>http://example.com/2026/12/08/%E6%88%91%E4%BB%AC%E6%80%BB%E6%98%AF%E7%9B%B8%E4%BF%A1%E4%B8%96%E7%95%8C%E6%98%AF%E7%BE%8E%E5%A5%BD%E7%9A%84%E2%80%A6%E2%80%A6/</id>
-    <link href="http://example.com/2026/12/08/%E6%88%91%E4%BB%AC%E6%80%BB%E6%98%AF%E7%9B%B8%E4%BF%A1%E4%B8%96%E7%95%8C%E6%98%AF%E7%BE%8E%E5%A5%BD%E7%9A%84%E2%80%A6%E2%80%A6/"/>
-    <published>2026-12-08T08:24:52.000Z</published>
-    <summary>有东西被加密了, 请输入密码查看.</summary>
-    <title>我们总是相信世界是美好的……</title>
-    <updated>2026-12-08T08:41:41.802Z</updated>
-  </entry>
+  <updated>2026-12-08T07:59:44.378Z</updated>
   <entry>
     <author>
       <name>TT</name>
