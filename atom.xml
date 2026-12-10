@@ -10,7 +10,27 @@
   <rights>All rights reserved 2026, TT</rights>
   <subtitle>一个蒟蒻的博客</subtitle>
   <title>TT's Blog</title>
-  <updated>2026-12-08T07:59:44.378Z</updated>
+  <updated>2026-12-10T09:02:02.541Z</updated>
+  <entry>
+    <author>
+      <name>TT</name>
+    </author>
+    <category term="学习笔记" scheme="http://example.com/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    <category term="学习笔记" scheme="http://example.com/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    <category term="离散化" scheme="http://example.com/tags/%E7%A6%BB%E6%95%A3%E5%8C%96/"/>
+    <content>
+      <![CDATA[<h1 id="离散化学习笔记"><a class="markdownIt-Anchor" href="#离散化学习笔记"></a> 离散化学习笔记</h1><h2 id="离散化是什么"><a class="markdownIt-Anchor" href="#离散化是什么"></a> 离散化是什么</h2><p>离散化是一种<strong>保序压缩</strong>技巧：当原始数据的值域很大、但实际出现的元素很少时，把原始数值替换成<strong>紧凑的相对排名</strong>，同时保持元素之间的大小关系不变。</p><p>它通常满足三条性质：</p><ul><li>原数组中较小的值，离散化后排名也较小；</li><li>原数组中相等的值，离散化后排名相同；</li><li>排名落在连续的小整数范围内，便于直接作为数组下标使用。</li></ul><p>离散化压缩的是<strong>下标空间</strong>，不是信息本身；大小关系必须完整保留。它通常是有损的——只保留相对排名，不保留原始数值。但如果同时保留一份有序的参照序列，就可以通过排名反查原始值。</p><h2 id="离散化的基础实现"><a class="markdownIt-Anchor" href="#离散化的基础实现"></a> 离散化的基础实现</h2><p>我们来看道题：<a href="https://www.luogu.com.cn/problem/B3694">B3694 【模板】数列离散化</a></p><p>这道题求的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">k</mi></mrow><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{rank}(i)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">rank</span></span><span class="mopen">(</span><span class="mord mathnormal">i</span><span class="mclose">)</span></span></span></span> 其实就是离散化的值。</p><p>我们考虑用排序、去重和二分来做，代码十分简单：</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">cin&gt;&gt;n;</span><br><span class="line">for_i(i,<span class="number">1</span>,n)</span><br><span class="line">&#123;</span><br><span class="line">    cin&gt;&gt;a[i];</span><br><span class="line">    b[i]=a[i];</span><br><span class="line">&#125;</span><br><span class="line"><span class="built_in">sort</span>(b<span class="number">+1</span>,b<span class="number">+1</span>+n);</span><br><span class="line">cnt=<span class="built_in">unique</span>(b<span class="number">+1</span>,b<span class="number">+1</span>+n)-b<span class="number">-1</span>;</span><br><span class="line">for_i(i,<span class="number">1</span>,n)</span><br><span class="line">&#123;</span><br><span class="line">    a[i]=<span class="built_in">lower_bound</span>(b<span class="number">+1</span>,b<span class="number">+1</span>+cnt,a[i])-b;</span><br><span class="line">    cout&lt;&lt;a[i]&lt;&lt;<span class="string">&quot; &quot;</span>;</span><br><span class="line">&#125;</span><br><span class="line">cout&lt;&lt;endl;</span><br></pre></td></tr></table></figure><h2 id="何时用离散化"><a class="markdownIt-Anchor" href="#何时用离散化"></a> 何时用离散化</h2><p>出现下列特征时，应该考虑离散化：</p><ul><li><strong>值域很大，元素很少</strong>：例如值域到 <code>1e9</code>，但实际只有 <code>1e5</code> 个数；</li><li><strong>需要拿数值当下标</strong>：例如权值树状数组、权值线段树、计数数组等；</li><li><strong>只关心相对大小或排名</strong>：不关心原始数值本身，只关心谁大谁小、排第几；</li><li><strong>按原始值域开数组会爆空间</strong>：按值域开数组不可行，但按元素个数开数组可行。</li></ul><p><strong>好了恭喜你学会了离散化！</strong></p>]]>
+    </content>
+    <id>http://example.com/2026/12/10/%E7%A6%BB%E6%95%A3%E5%8C%96/</id>
+    <link href="http://example.com/2026/12/10/%E7%A6%BB%E6%95%A3%E5%8C%96/"/>
+    <published>2026-12-10T09:02:02.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="离散化学习笔记"><a class="markdownIt-Anchor" href="#离散化学习笔记"></a> 离散化学习笔记</h1>
+<h2 id="离散化是什么"><a class="markdownIt-Anchor" href="#离散化是什么">]]>
+    </summary>
+    <title>离散化</title>
+    <updated>2026-12-10T09:02:02.541Z</updated>
+  </entry>
   <entry>
     <author>
       <name>TT</name>
