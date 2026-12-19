@@ -4,7 +4,7 @@
  */
 @import url("https://fonts.googleapis.com/css?family=Mulish:400,400italic,700,700italic|Noto Serif SC:400,400italic,700,700italic&display=swap");
 @import url("https://cdn.jsdelivr.net/npm/@callmebill/lxgw-wenkai-web@latest/style.css");
-@import url("https://cdn.jsdelivr.net/npm/firacode@6.2.0/distr/fira_code.css");
+@import url("https://cdn.jsdelivr.net/npm/firacode@latest/distr/fira_code.css");
 main {
   --red-0: #ff0000;
   --red-1: #ff5252;
